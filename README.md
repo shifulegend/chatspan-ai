@@ -24,14 +24,6 @@ One app for Windows and Linux that runs on your own computer. Your chats are sav
 4. The model can search further, and you can read every word with View transcript.
 5. Recall works by searching, so now and then it can miss a passage, but every word stays in the chat log.
 
-## How it never forgets
-
-1. It watches how full the chat is.
-2. When the chat is nearly full, it sums up older turns and deletes nothing.
-3. Before each reply, it finds related old details on its own.
-4. The model can search further, and you can read every word with View transcript.
-5. Recall works by searching, so now and then it can miss a passage, but every word stays in the chat log.
-
 ## Features
 
 - **Compaction:** when a chat reaches 90% of the model's context window (adjustable), older turns become a short summary, up to the last 5 exchanges stay word for word (adjustable), and every original turn stays saved for recall.

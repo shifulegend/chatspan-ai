@@ -77,9 +77,11 @@ flowchart LR
     S -->|"read by lookup tools"| L
 ```
 
-## Privacy and problems
+## Privacy
 
 The installed app asks whether to share usage statistics. If you say yes, it sends a short record of each app start, chat, message, reply and search or feedback use, with the app version, operating system and the hour, and no ID, so records can't be linked to you. It never sends chat transcripts or message content. If you say no, it sends nothing. You can change this in **Settings → Logging → Share usage statistics**.
+
+## Problems
 
 To report a bug or a problem, open an issue in this repository.
 

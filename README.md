@@ -38,11 +38,11 @@ One app for Windows and Linux that runs on your own computer. Your chats are sav
 
 Download from the [latest release](https://github.com/shifulegend/chatspan-ai/releases/latest):
 
-- **Windows:** run `ChatSpan-AI-Setup-<version>.exe`. It installs to `C:\Program Files\ChatSpan AI` and adds Start menu and desktop shortcuts. The installer also offers "only for me" (no admin rights).
-- **Debian, Ubuntu and derivatives:** `sudo apt install ./chatspan-ai_<version>_amd64.deb`, then start **ChatSpan AI** from your app menu or run `chatspan-ai`. It installs to `/opt/chatspan-ai`.
+- **Windows:** run `ChatSpan-AI-Setup.exe`. It installs to `C:\Program Files\ChatSpan AI` and adds Start menu and desktop shortcuts. The installer also offers "only for me" (no admin rights).
+- **Debian, Ubuntu and derivatives:** `sudo apt install ./chatspan-ai_amd64.deb`, then start **ChatSpan AI** from your app menu or run `chatspan-ai`. It installs to `/opt/chatspan-ai`.
 - **Other Linux (x86_64), no root:** `curl -fsSL https://github.com/shifulegend/chatspan-ai/releases/latest/download/install-linux.sh | sh` installs under `~/.local/share/chatspan-ai`.
 
-Versions for Mac and Android are not available yet.
+Each release lists SHA-256 checksums in `SHA256SUMS.txt`. Versions for Mac and Android are not available yet.
 
 Your chats and settings live in your user data folder (`%LOCALAPPDATA%\ChatSpanAI` on Windows, `~/.local/share/chatspan-ai` on Linux), never in the install folder, so upgrading or uninstalling does not touch them. A new install starts with an empty database.
 

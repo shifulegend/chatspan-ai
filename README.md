@@ -10,7 +10,7 @@ License: PolyForm Strict 1.0.0. Beta. Windows and Linux.
   </video>
 </p>
 
-<p align="center"><sub>A 20-second look: the context meter warns that compaction will run, older turns are summed up and kept, and a question about the very first message is still answered. The chat in the video is made up. <a href="assets/chatspan-ai-launch.mp4">Watch the video (MP4, 2 MB)</a>.</sub></p>
+<p align="center"><sub>A 20-second look: the context meter warns that compaction will run, older turns are summed up and kept, and a question about the very first message is still answered. The chat in the video is made up. <a href="assets/chatspan-ai-launch.mp4">Watch the video (MP4, 1 MB)</a>.</sub></p>
 
 ## Why
 

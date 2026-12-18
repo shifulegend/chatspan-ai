@@ -4,6 +4,14 @@
 
 License: PolyForm Strict 1.0.0. Beta. Windows and Linux.
 
+<p align="center">
+  <video src="assets/chatspan-ai-launch.mp4" poster="assets/chatspan-ai-launch-poster.jpg" controls muted playsinline width="720">
+    <a href="assets/chatspan-ai-launch.mp4"><img src="assets/chatspan-ai-launch-poster.jpg" alt="Poster of the ChatSpan AI launch video: a long chat reaches its context limit, older turns are summed up, and a question about the first message still gets the right answer." width="720"></a>
+  </video>
+</p>
+
+<p align="center"><sub>A 20-second look: the context meter warns that compaction will run, older turns are summed up and kept, and a question about the very first message is still answered. The chat in the video is made up. <a href="assets/chatspan-ai-launch.mp4">Watch the video (MP4, 2 MB)</a>.</sub></p>
+
 ## Why
 
 Long AI chats hit token limits, blur details, or force restarts. ChatSpan AI keeps one continuous thread going:

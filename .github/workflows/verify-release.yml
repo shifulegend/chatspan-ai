@@ -1,0 +1,36 @@
+name: Verify release downloads
+
+# Public repos run Actions for free. Once a week, and whenever a release is published, download
+# the files of the latest release and check them against SHA256SUMS.txt and manifest.json.
+on:
+  release:
+    types: [published, edited]
+  schedule:
+    - cron: "23 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Download the latest release and check it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir dl && cd dl
+          gh release download --repo "$GITHUB_REPOSITORY" --pattern '*'
+          ls -l
+          sha256sum -c SHA256SUMS.txt
+          python3 - <<'PY'
+          import json, os
+          m = json.load(open("manifest.json"))
+          for name, entry in m["files"].items():
+              size = os.path.getsize(name)
+              assert size == entry["size"], f"{name}: size {size} != {entry['size']}"
+          print("manifest sizes match", m["version"])
+          PY

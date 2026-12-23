@@ -87,7 +87,7 @@ flowchart LR
 
 ## Privacy
 
-The installed app asks whether to share usage statistics. If you say yes, it sends a short record of each app start, chat, message, reply and search or feedback use, with the app version, operating system and the hour, and no ID, so records can't be linked to you. It never sends chat transcripts or message content. If you say no, it sends nothing. You can change this in **Settings → Logging → Share usage statistics**.
+The installed app asks whether to share usage statistics. If you say yes, it sends records under a random install ID: app starts and activity, setup type, country, the optional answer to where you heard of the app, provider and model family, message and reply statistics, feature use and crash locations. The full list is at [chatspanai.com/privacy.html](https://www.chatspanai.com/privacy.html). It never sends chat transcripts or message content. If you say no, it sends nothing and the ID is deleted. You can change this in **Settings → Logging → Share usage statistics**.
 
 ## Problems
 

@@ -32,7 +32,7 @@ was used, and usage statistics were set to No.
 
 Watch the full Linux install, Ollama connection, and first chat:
 [chatspan-ai-linux-ollama-demo.mp4](assets/chatspan-ai-linux-ollama-demo.mp4)
-(about 7 minutes, 2 MB)
+(2 minutes 39 seconds, 2 MB)
 
 Checksums for the demo video and screenshots are in
 [assets/SHA256SUMS-demo.txt](assets/SHA256SUMS-demo.txt). Release downloads

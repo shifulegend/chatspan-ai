@@ -24,9 +24,11 @@ was used, and usage statistics were set to No.
 
 ![Pick Ollama models](assets/screenshots/03-pick-ollama-models.png)
 
-![Recall of exact details from earlier in the chat](assets/screenshots/04-recall-exact-details.png)
+![Consent yes](assets/screenshots/04-consent-yes.png)
 
-![Settings](assets/screenshots/05-settings.png)
+![Compact now menu](assets/screenshots/05-compact-now-menu.png)
+
+![Recall after compaction](assets/screenshots/06-recall-after-compaction.png)
 
 Watch the full Linux install, Ollama connection, and first chat:
 [chatspan-ai-linux-ollama-demo.mp4](assets/chatspan-ai-linux-ollama-demo.mp4)
@@ -124,3 +126,7 @@ To report a bug or a problem, open an issue in this repository.
 ## License
 
 [PolyForm Strict 1.0.0](https://polyformproject.org/licenses/strict/1.0.0) (source-available: noncommercial unmodified use only; no modifications, redistribution, or commercial use). Copyright © 2026 shifulegend. Every installer includes `LICENSE.txt` and `THIRD-PARTY-NOTICES.txt` (each bundled package with its licence); the Windows installer shows the licence before installing.
+![Consent yes](assets/screenshots/04-consent-yes.png)
+
+![Compact now menu](assets/screenshots/05-compact-now-menu.png)
+

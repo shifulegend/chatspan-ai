@@ -1,4 +1,4 @@
-bafde21746ad32647f7be46da3857566865452dbf28f5ef1893c6dbc1f883b7f  assets/chatspan-ai-linux-ollama-demo.mp4
+3791e1b5ceb8aecc98202a0cfdc63b1dca7a66162e80012da13b26882351c710  assets/chatspan-ai-linux-ollama-demo.mp4
 a259c69f64858786455f47117206d89ef0bd473ab409dd38d03c8e5920d59abb  assets/chatspan-ai-linux-ollama-demo-poster.png
 d168ffcbcfed82265123afee797124f18bae481d7fb28a6469277ad661c2cacb  assets/screenshots/01-linux-install-and-checksum.png
 61975e907caabcc4724603be327e33167101ffe7e6cca65ff44f0c37fa5c2029  assets/screenshots/02-connect-a-model.png

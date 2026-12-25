@@ -12,6 +12,32 @@ License: PolyForm Strict 1.0.0. Beta. Windows and Linux.
 
 <p align="center"><sub>A 20-second look: the context meter warns that compaction will run, older turns are summed up and kept, and a question about the very first message is still answered. <a href="assets/chatspan-ai-launch.mp4">Watch the video (MP4, 1 MB)</a>.</sub></p>
 
+## Screenshots and Linux demo
+
+Real screenshots from the Linux app connected to a local Ollama model
+(qwen2.5:1.5b for chat, nomic-embed-text for search by meaning). No API key
+was used, and usage statistics were set to No.
+
+![Linux install and checksum check](assets/screenshots/01-linux-install-and-checksum.png)
+
+![Connect a model](assets/screenshots/02-connect-a-model.png)
+
+![Pick Ollama models](assets/screenshots/03-pick-ollama-models.png)
+
+![Consent yes](assets/screenshots/04-consent-yes.png)
+
+![Compact now menu](assets/screenshots/05-compact-now-menu.png)
+
+![Recall after compaction](assets/screenshots/06-recall-after-compaction.png)
+
+Watch the full Linux install, Ollama connection, and first chat:
+[chatspan-ai-linux-ollama-demo.mp4](assets/chatspan-ai-linux-ollama-demo.mp4)
+(2 minutes 39 seconds, 2 MB)
+
+Checksums for the demo video and screenshots are in
+[assets/SHA256SUMS-demo.txt](assets/SHA256SUMS-demo.txt). Release downloads
+keep their own checksums in `SHA256SUMS.txt` on each release.
+
 ## Why
 
 Long AI chats hit token limits, blur details, or force restarts. ChatSpan AI keeps one continuous thread going:
@@ -100,3 +126,7 @@ To report a bug or a problem, open an issue in this repository.
 ## License
 
 [PolyForm Strict 1.0.0](https://polyformproject.org/licenses/strict/1.0.0) (source-available: noncommercial unmodified use only; no modifications, redistribution, or commercial use). Copyright © 2026 shifulegend. Every installer includes `LICENSE.txt` and `THIRD-PARTY-NOTICES.txt` (each bundled package with its licence); the Windows installer shows the licence before installing.
+![Consent yes](assets/screenshots/04-consent-yes.png)
+
+![Compact now menu](assets/screenshots/05-compact-now-menu.png)
+
